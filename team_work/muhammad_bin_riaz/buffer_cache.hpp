@@ -15,7 +15,7 @@ public:
     void put(const std::string& key) {
         if (!capacity_) return;
         auto it=map_.find(key);
-        if(it!=map_.end()){ lru_.erase(it->second); map_.erase(it); }
+        if(it!=map_.end()){ lru_.erase(it->second); map_.erase(it); } // remove old entry
         lru_.push_front(key); map_[key]=lru_.begin();
         if(map_.size()>capacity_){ map_.erase(lru_.back()); lru_.pop_back(); }
     }
