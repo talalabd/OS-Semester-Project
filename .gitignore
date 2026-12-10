@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+cpp/build/
+*.exe
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+# Manual test checklist
+- Build succeeds with C++20 compiler.
+- Empty workload is rejected by GUI.
+- Cylinder values outside [0, cylinder_count) are rejected.
+- FCFS preserves arrival order.
+- SSTF selects the nearest cylinder from the current head.
+- SCAN and C-SCAN produce different wrap ordering for a workload with requests on both sides of the head.
+- Priority selects smaller numeric priority first.
+- EDF selects earliest deadline first.
+- Hybrid prioritizes requests within the five-time-unit urgent window, then uses SCAN ordering.
+- Repeated READ for same process/cylinder can hit buffer cache.
+- Output reports wait, turnaround, seek, deadline misses, cache and interrupts.

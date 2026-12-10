@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/user/OneDrive/Desktop/OS_Disk_IO_CPP_Core_Project/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe   -g -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles\\disk_engine.dir\\src\\main.cpp.obj -c C:\\Users\\user\\OneDrive\\Desktop\\OS_Disk_IO_CPP_Core_Project\\cpp\\src\\main.cpp",
+  "file": "C:/Users/user/OneDrive/Desktop/OS_Disk_IO_CPP_Core_Project/cpp/src/main.cpp",
+  "output": "CMakeFiles/disk_engine.dir/src/main.cpp.obj"
+}
+]

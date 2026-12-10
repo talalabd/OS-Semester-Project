@@ -1,0 +1,3 @@
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E rm -f CMakeFiles\disk_engine.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\disk_engine.dir/objects.a @CMakeFiles\disk_engine.dir\objects1.rsp
+C:\msys64\ucrt64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\disk_engine.dir/objects.a -Wl,--no-whole-archive -o disk_engine.exe -Wl,--out-implib,libdisk_engine.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\disk_engine.dir\linkLibs.rsp
