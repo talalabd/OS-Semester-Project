@@ -8,4 +8,4 @@ inline std::vector<DiskRequest> schedule_fcfs(std::vector<DiskRequest> q, int) {
         return a.id < b.id;
     });
     return q;
-}
+} // First Come First Serve (FCFS) scheduling algorithm
